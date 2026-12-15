@@ -3,6 +3,7 @@ export function render(container, users) {
 
   users.forEach((user, index) => {
     const tr = document.createElement("tr");
+    tr.dataset.userId = user.id;
 
     const tdId = document.createElement("td");
     tdId.textContent = index + 1;
@@ -27,9 +28,12 @@ export function render(container, users) {
     const btnEdit = document.createElement("button");
     btnEdit.classList.add("btn", "btn-edit");
     btnEdit.textContent = "Edit";
+    btnEdit.dataset.action = "edit";
+
     const btnDelete = document.createElement("button");
     btnDelete.classList.add("btn", "btn-delete");
     btnDelete.textContent = "Delete";
+    btnDelete.dataset.action = "delete";
 
     tdActions.appendChild(btnEdit);
     tdActions.appendChild(btnDelete);

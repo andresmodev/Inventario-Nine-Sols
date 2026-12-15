@@ -94,29 +94,5 @@
     "email": "ejemplo123@ejemplo.com",
     "age": 21,
     "isActive": false
-  },
-  {
-    "id": "2001b6a0-0eef-4c56-8692-4e830fbd7cb8",
-    "name": "Ejemplo 2",
-    "userName": "ejemplo456",
-    "email": "ejemplo456@ejemplo.com",
-    "age": 15,
-    "isActive": true
-  },
-  {
-    "id": "1b07f724-dc21-4ca0-bde7-dfc10d9e50cc",
-    "name": "Ejemplo 4",
-    "userName": "3w",
-    "email": "andres123@fdd.com",
-    "age": 34,
-    "isActive": false
-  },
-  {
-    "id": "4883e82b-e9f8-4f5d-bae9-dcb0d6fff314",
-    "name": "Ejemplo 5",
-    "userName": "ejemplo456",
-    "email": "andres123@example.com",
-    "age": 15,
-    "isActive": false
   }
 ]

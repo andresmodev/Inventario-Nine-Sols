@@ -61,9 +61,15 @@ El proyecto se construye paso a paso mediante ramas de características (_featur
 21. [x] Validar el metodo (`DELETE`), extraer el `id` y eliminar el usuario.
 22. [x] Crear una función en _fileServices.js_ que busque por el `id` y filtre un nuevo arreglo y sobreescriba los datos `JSON`.
 23. [x] Probar quue el devuelva el código correcto y que si elimine el usuario con _Thunder Client_.
-24. [ ] Implementación de actualización(`PUT`).
-25. [ ] Validaciones tanto en cliente como en servidor.
+24. [x] Función encargada de hacer la petición (`DELETE`).
+25. [x] Asignar atributo `data-userId` con el valor del id del usuario al elemento `tr` dinámico.
+26. [x] asignar atributo `data-action*` a los botones de eliminar y editar.
+27. [x] Delegación de eventos en el contenedor padre para capturar cuando se de clic a eliminar.
+28. [x] Integración del frontend con el backend para eliminar correctamente un usuario.
+29. [ ] TODO: Cuando finalice refactorizar quien se encarga de capturar los errores en el FRONT MIRAR GPT.
+30. [ ] Implementación de actualización(`PUT`).
+31. [ ] Validaciones tanto en cliente como en servidor.
 
 ---
 
-## Version 0.3.0
+## Version 0.4.0
